@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="京东物流中文首页的课程复刻作品，展示物流服务、行业解决方案和运单查询界面。">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="referrer" content="no-referrer">
+  <title>京东物流首页 · 课程复刻</title>
+  <link rel="icon" href="assets/home/favicon.ico">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="product.css">
+  <link rel="stylesheet" href="lower.css">
+  <script defer src="home.js"></script>
+  <script defer src="product.js"></script>
+  <script defer src="lower.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到主要内容</a>
+  <header class="site-header" id="top">
+    <div class="utility">
+      <div class="nav-width utility-inner">
+        <span class="course-mark">课程复刻作品</span>
+        <details class="utility-menu">
+          <summary>集团网站</summary>
+          <div class="utility-links">
+            <a href="https://www.jd.com/" target="_blank" rel="noopener noreferrer">京东集团</a>
+            <a href="https://www.jdl.com/" target="_blank" rel="noopener noreferrer">京东物流官网</a>
+          </div>
+        </details>
+        <details class="utility-menu">
+          <summary>简体中文</summary>
+          <div class="utility-links">
+            <a href="#top">简体中文</a>
+            <a href="https://www.jdl.com/en/" target="_blank" rel="noopener noreferrer" lang="en">English</a>
+          </div>
+        </details>
+        <a href="https://sso.jdl.com/sso/login?from=jdlwl_pc&amp;ReturnUrl=https%3A%2F%2Fwww.jdl.com%2F" target="_blank" rel="noopener noreferrer" aria-label="前往京东物流官网登录">登录</a>
+      </div>
+    </div>
+    <div class="nav-bar">
+      <div class="nav-width nav-inner">
+        <a class="brand" href="#top" aria-label="京东物流首页复刻">
+          <img src="assets/home/logo.png" alt="JDL 京东物流" width="347" height="58">
+        </a>
+        <span class="mobile-course-mark">课程复刻</span>
+        <nav class="desktop-nav" id="desktop-nav" aria-label="主导航">
+          <a class="nav-item is-current" href="#top" aria-current="page">首页</a>
+        </nav>
+        <div class="mobile-actions">
+          <button type="button" class="language-button" aria-label="选择语言" aria-controls="mobile-language" aria-expanded="false">简</button>
+          <button type="button" class="mobile-icon" id="menu-button" aria-label="打开导航" aria-expanded="false" aria-controls="mobile-nav"><img src="assets/home/menu.png" alt="" width="24" height="24"></button>
+          <a class="mobile-icon" href="https://sso.jdl.com/sso/login?from=jdlwl_pc&amp;ReturnUrl=https%3A%2F%2Fwww.jdl.com%2F" target="_blank" rel="noopener noreferrer" aria-label="前往京东物流官网登录"><img src="assets/home/account.png" alt="" width="24" height="24"></a>
+        </div>
+      </div>
+      <div class="desktop-dropdown" id="desktop-dropdown" hidden></div>
+      <nav class="mobile-nav" id="mobile-nav" aria-label="移动端主导航" hidden></nav>
+      <div class="mobile-language" id="mobile-language" hidden><a href="#top">简体中文</a><a href="https://www.jdl.com/en/" target="_blank" rel="noopener noreferrer" lang="en">English</a></div>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero" aria-label="京东物流宣传轮播" aria-roledescription="轮播">
+      <div class="hero-screen" id="hero-screen">
+        <video class="hero-video" id="hero-video" muted loop playsinline preload="none" poster="assets/home/hero-poster.webp" aria-hidden="true"></video>
+        <picture class="hero-picture" id="hero-picture">
+          <img id="hero-image" src="assets/home/mobile-2.webp" width="750" height="400" alt="大促备货，用京东物流" fetchpriority="high">
+        </picture>
+        <h1 class="hero-title nav-width" id="hero-title">助力企业降本增效<br>一体化供应链解决方案专家</h1>
+      </div>
+      <div class="hero-controls" id="hero-controls" aria-label="轮播切换"></div>
+    </section>
+    <section class="quick-tools" aria-label="物流快速服务">
+      <form class="tracking" id="tracking-form" autocomplete="off">
+        <div class="tracking-inner">
+          <label for="tracking-code" class="sr-only">运单号或包裹号</label>
+          <img src="assets/home/search.png" class="search-icon" alt="" width="48" height="50">
+          <input type="text" id="tracking-code" placeholder="请输入运单号或包裹号" maxlength="35" spellcheck="false">
+          <button class="red-button tracking-submit" type="submit">查快递</button>
+        </div>
+      </form>
+      <div class="shortcuts">
+        <div class="shortcut-entry">
+          <a class="shortcut" href="https://www.jdl.com/send/sendSingleEntry/?isCnet=1" data-mobile-href="https://kd.jd.com/express/?source=wlgwj" target="_blank" rel="noopener noreferrer">
+            <span class="shortcut-icon" style="--sprite:url('assets/home/send.png')"></span><span>我要寄件</span>
+          </a>
+          <a class="batch-link" href="https://www.jdl.com/cnetRoute/batchIndex?source=gwsyqp&amp;jfe_flow_source_pc=f04a0a1" target="_blank" rel="noopener noreferrer">寄多件更方便</a>
+        </div>
+        <a class="shortcut" href="https://www.jdl.com/aging-page/" target="_blank" rel="noopener noreferrer">
+          <span class="shortcut-icon" style="--sprite:url('assets/home/time.png')"></span><span>运费&amp;时效查询</span>
+        </a>
+        <a class="shortcut" href="https://www.jdl.com/serve-range/" target="_blank" rel="noopener noreferrer">
+          <span class="shortcut-icon" style="--sprite:url('assets/home/range.png')"></span><span>服务范围</span>
+        </a>
+        <a class="shortcut" href="https://www.jdl.com/network/" target="_blank" rel="noopener noreferrer">
+          <span class="shortcut-icon" style="--sprite:url('assets/home/branches.png')"></span><span>网点查询</span>
+        </a>
+      </div>
+    </section>
+    <div id="products-home"></div>
+    <div id="lower-home"></div>
+  </main>
+  <aside class="floating-actions" aria-label="快捷帮助">
+    <div class="floating-group">
+      <button class="floating-consult" data-support="consult" type="button" aria-label="合作咨询"><img src="assets/home/consult.webp" width="162" height="162" alt=""></button>
+      <button class="floating-chat" data-support="chat" type="button" aria-label="客服电话" title="客服电话"><img src="assets/home/chat.png" width="108" height="108" alt=""></button>
+      <button class="floating-contact" data-support="consult" type="button" aria-label="合作咨询" title="合作咨询"><img src="assets/home/contact.png" width="108" height="108" alt=""><span>合作咨询</span></button>
+    </div>
+    <button type="button" class="back-top" aria-label="返回顶部" title="返回顶部"><span></span></button>
+  </aside>
+  <dialog class="site-dialog" id="tracking-dialog" aria-labelledby="tracking-title">
+    <form method="dialog"><button class="dialog-close" aria-label="关闭">×</button></form>
+    <h2 id="tracking-title">查快递</h2>
+    <p>这是课程复刻页面。查询真实运单请前往京东物流官网。</p>
+    <button class="sample-button" id="sample-button" type="button">查看示例物流轨迹</button>
+    <div class="sample-result" id="sample-result" hidden>
+      <strong>示例运单 · 已签收</strong>
+      <ol>
+        <li>当天 16:30 · 包裹已签收</li>
+        <li>当天 09:20 · 快递员正在派送</li>
+        <li>前一天 18:10 · 快递员已揽收</li>
+      </ol>
+    </div>
+    <a class="red-button dialog-action" href="https://www.jdl.com/orderSearch" target="_blank" rel="noopener noreferrer">前往官网查快递</a>
+  </dialog>
+  <dialog class="site-dialog" id="support-dialog" aria-labelledby="support-title">
+    <form method="dialog"><button class="dialog-close" aria-label="关闭">×</button></form>
+    <h2 id="support-title">合作咨询</h2>
+    <p id="support-description">企业物流合作与服务咨询可通过京东物流官网联系。</p>
+    <a class="red-button dialog-action" id="support-link" href="https://www.jdl.com/ecology/cooperation" target="_blank" rel="noopener noreferrer">前往官网联系我们</a>
+  </dialog>
+</body>
+</html>
